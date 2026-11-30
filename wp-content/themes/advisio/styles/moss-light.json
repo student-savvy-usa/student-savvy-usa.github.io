@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"title": "Moss (light)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base", "color": "#F0F1EA" },
+				{ "slug": "base-2", "name": "Secondary base", "color": "#E4E6DA" },
+				{ "slug": "contrast", "name": "Text", "color": "#1E2A1F" },
+				{ "slug": "primary", "name": "Primary", "color": "#3B5B3E" },
+				{ "slug": "secondary", "name": "Secondary", "color": "#6E7F5C" },
+				{ "slug": "accent", "name": "Accent", "color": "#B8623F" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)",
+			"text": "var(--wp--preset--color--contrast)"
+		}
+	}
+}

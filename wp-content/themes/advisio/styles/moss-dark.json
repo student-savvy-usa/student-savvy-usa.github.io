@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"title": "Moss (dark)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base", "color": "#12160F" },
+				{ "slug": "base-2", "name": "Secondary base", "color": "#1B2116" },
+				{ "slug": "contrast", "name": "Text", "color": "#E7EAE1" },
+				{ "slug": "primary", "name": "Primary", "color": "#7FA37E" },
+				{ "slug": "secondary", "name": "Secondary", "color": "#96A187" },
+				{ "slug": "accent", "name": "Accent", "color": "#D98A63" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)",
+			"text": "var(--wp--preset--color--contrast)"
+		},
+		"elements": {
+			"button": {
+				"color": {
+					"text": "var(--wp--preset--color--base)",
+					"background": "var(--wp--preset--color--primary)"
+				}
+			}
+		}
+	}
+}

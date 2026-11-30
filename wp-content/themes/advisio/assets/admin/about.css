@@ -1,0 +1,346 @@
+/* Advisio: Appearance > About Advisio. */
+
+.advisio-about {
+	--advisio-navy: #1b3a5b;
+	--advisio-ink: #16232f;
+	--advisio-muted: #4c6b85;
+	--advisio-gold: #b8862f;
+	--advisio-line: #dde3e9;
+	--advisio-blue: #2563eb;
+	max-width: 1240px;
+	color: var(--advisio-ink);
+}
+
+.advisio-about h2,
+.advisio-about h3 {
+	color: var(--advisio-ink);
+}
+
+/* Hero */
+.advisio-about__hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+	gap: 40px;
+	align-items: center;
+	margin-top: 20px;
+	padding: 44px;
+	border-radius: 14px;
+	background: linear-gradient(135deg, #1b3a5b 0%, #16232f 100%);
+	color: #fff;
+}
+
+.advisio-about .advisio-about__eyebrow {
+	margin: 0 0 10px;
+	color: #e3c27f;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.advisio-about .advisio-about__title {
+	margin: 0 0 14px;
+	color: #fff;
+	font-family: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+	font-size: 40px;
+	font-weight: 400;
+	line-height: 1.15;
+}
+
+.advisio-about .advisio-about__lead {
+	max-width: 560px;
+	margin: 0 0 26px;
+	color: #d5dee7;
+	font-size: 15px;
+	line-height: 1.65;
+}
+
+.advisio-about__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0;
+}
+
+.advisio-about__hero .button-primary {
+	border-color: var(--advisio-gold);
+	background: var(--advisio-gold);
+	color: #fff;
+}
+
+.advisio-about__hero .button-primary:hover,
+.advisio-about__hero .button-primary:focus {
+	border-color: #9d7127;
+	background: #9d7127;
+	color: #fff;
+}
+
+.advisio-about__hero .button:not(.button-primary) {
+	border-color: rgba(255, 255, 255, 0.45);
+	background: transparent;
+	color: #fff;
+}
+
+.advisio-about__hero .button:not(.button-primary):hover,
+.advisio-about__hero .button:not(.button-primary):focus {
+	border-color: #fff;
+	background: rgba(255, 255, 255, 0.08);
+	color: #fff;
+}
+
+.advisio-about__shot img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 10px;
+	box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+}
+
+/* Section headings */
+.advisio-about .advisio-about__heading {
+	margin: 40px 0 16px;
+	font-size: 22px;
+}
+
+/* Getting started */
+.advisio-about__steps {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.advisio-about__step,
+.advisio-about__card {
+	position: relative;
+	margin: 0;
+	padding: 24px;
+	border: 1px solid var(--advisio-line);
+	border-radius: 12px;
+	background: #fff;
+}
+
+.advisio-about__number {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	margin-bottom: 14px;
+	border-radius: 50%;
+	background: var(--advisio-navy);
+	color: #fff;
+	font-weight: 600;
+}
+
+.advisio-about__step h3,
+.advisio-about__card h3 {
+	margin: 0 0 8px;
+	font-size: 15px;
+}
+
+.advisio-about__step p,
+.advisio-about__card p {
+	margin: 0 0 14px;
+	color: var(--advisio-muted);
+	line-height: 1.6;
+}
+
+.advisio-about__step a,
+.advisio-about__card a {
+	color: var(--advisio-navy);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.advisio-about__step a:hover,
+.advisio-about__card a:hover {
+	color: var(--advisio-gold);
+}
+
+/* Recommended plugin */
+.advisio-about__plugin {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 380px;
+	gap: 24px;
+	align-items: center;
+	margin-top: 40px;
+	padding: 36px 40px;
+	border: 1px solid #dbe6fb;
+	border-radius: 14px;
+	background: linear-gradient(90deg, #eff6ff 0, #fff 420px);
+}
+
+.advisio-about__plugin-logo {
+	display: block;
+	margin-bottom: 14px;
+	border-radius: 12px;
+	box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+}
+
+.advisio-about .advisio-about__badge {
+	display: inline-block;
+	margin: 0 0 8px;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: #dbeafe;
+	color: #1d4ed8;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.advisio-about__plugin h2 {
+	margin: 0 0 8px;
+	font-size: 22px;
+}
+
+.advisio-about__plugin-body > p {
+	max-width: 620px;
+	color: #3c434a;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.advisio-about__checks {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 6px 28px;
+	max-width: 760px;
+	margin: 0 0 20px;
+	padding: 0;
+	list-style: none;
+}
+
+.advisio-about__checks li {
+	position: relative;
+	margin: 0;
+	padding-left: 24px;
+	color: #3c434a;
+	line-height: 1.5;
+}
+
+.advisio-about__checks li::before {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 0;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: var(--advisio-blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+
+.advisio-about .advisio-about__plugin-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 18px;
+	margin: 0;
+}
+
+.advisio-about__plugin-actions > a:not(.button) {
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.advisio-about__plugin .button-primary {
+	margin: 0;
+	border-color: var(--advisio-blue);
+	background: var(--advisio-blue);
+}
+
+.advisio-about__plugin .button-primary:hover,
+.advisio-about__plugin .button-primary:focus {
+	border-color: #1d4ed8;
+	background: #1d4ed8;
+}
+
+.advisio-about__plugin .button.is-busy {
+	opacity: 0.8;
+	pointer-events: none;
+}
+
+.advisio-about__plugin .button.is-busy::before {
+	content: "\f463";
+	display: inline-block;
+	margin: 0 6px 0 -4px;
+	font: 400 18px/1 dashicons;
+	vertical-align: middle;
+	animation: rotation 2s linear infinite;
+}
+
+.advisio-about__active {
+	color: #00a32a;
+	font-weight: 600;
+}
+
+.advisio-about__active::before {
+	content: "\f147";
+	margin-right: 4px;
+	font: 400 20px/1 dashicons;
+	vertical-align: -5px;
+}
+
+.advisio-about .advisio-plugin-notice__message {
+	margin: 12px 0 0;
+	font-size: 13px;
+}
+
+.advisio-about .advisio-plugin-notice__message:empty {
+	display: none;
+}
+
+.advisio-about__plugin.has-error .advisio-plugin-notice__message {
+	color: #b32d2e;
+}
+
+.advisio-about__plugin-media img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/* Help */
+.advisio-about__help {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 16px;
+}
+
+/* Smaller screens */
+@media (max-width: 1100px) {
+	.advisio-about__steps {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.advisio-about__plugin {
+		grid-template-columns: 1fr;
+	}
+
+	.advisio-about__plugin-media {
+		display: none;
+	}
+}
+
+@media (max-width: 782px) {
+	.advisio-about__hero {
+		grid-template-columns: 1fr;
+		padding: 28px 22px;
+	}
+
+	.advisio-about .advisio-about__title {
+		font-size: 30px;
+	}
+
+	.advisio-about__plugin {
+		padding: 26px 22px;
+	}
+
+	.advisio-about__steps,
+	.advisio-about__help,
+	.advisio-about__checks {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"title": "Harbor (light)",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Base", "color": "#EEF1F4" },
+				{ "slug": "base-2", "name": "Secondary base", "color": "#E1E7EC" },
+				{ "slug": "contrast", "name": "Text", "color": "#16232F" },
+				{ "slug": "primary", "name": "Primary", "color": "#1B3A5B" },
+				{ "slug": "secondary", "name": "Secondary", "color": "#4C6B85" },
+				{ "slug": "accent", "name": "Accent", "color": "#B8862F" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)",
+			"text": "var(--wp--preset--color--contrast)"
+		}
+	}
+}
